@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ushna Adeel | Software Engineering Student</title>
+<meta name="description" content="Portfolio of Ushna Adeel, a Software Engineering student at the University of Sindh, Jamshoro, interested in AI/ML and parallel computing.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/avatar.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="side">
+  <a class="brand" href="#home"><img src="assets/avatar.svg" alt="Ushna Adeel avatar with initials UA" width="44" height="44"><span>Ushna Adeel</span></a>
+  <button class="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav id="nav" aria-label="Main">
+    <a href="#about">About</a><a href="#objective">Career objective</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#case-study">Case study</a><a href="#experience">Experience</a><a href="#learning">Courses</a><a href="#achievements">Achievements</a><a href="#specializations">Focus areas</a><a href="#process">Working process</a><a href="#resume">Resume</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="main">
+<section id="home" class="hero">
+  <div class="threads" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <p class="kicker">Software Engineering student, University of Sindh</p>
+  <h1>Ushna Adeel</h1>
+  <p class="lead">I am learning to build software that does more work in less time: parallel programs in C/C++ and, next, machine learning models.</p>
+  <p class="actions"><a class="btn" href="#projects">See my projects</a><a class="btn ghost" href="cv/Ushna_Adeel_CV.pdf" download>Download CV</a></p>
+</section>
+
+<section id="about"><h2>About me</h2>
+  <p>I am a third-year Software Engineering student at the University of Sindh, Jamshoro (Roll No. SWE/2K24/161). I like problems where a clear idea turns into working code, and I enjoy seeing how splitting a task across threads changes how a program behaves.</p>
+  <p>My strengths are problem solving and working well in a team. My main interests are parallel and distributed computing, AI and machine learning, and clean, readable code.</p>
+</section>
+
+<section id="objective"><h2>Career objective</h2>
+  <p>To grow into an AI/ML engineer who understands how to make models and data pipelines run efficiently. I want an internship where I can apply my C/C++ and web foundations, learn from experienced engineers, and contribute to real projects.</p>
+</section>
+
+<section id="education"><h2>Education</h2>
+  <article class="row"><h3>BS Software Engineering</h3><p>University of Sindh, Jamshoro. Department of Software Engineering. Currently in Semester 6 (3rd year).</p>
+  <p>Relevant coursework: Parallel and Distributed Computing, with hands-on OpenMP labs.</p></article>
+</section>
+
+<section id="skills"><h2>Technical skills</h2>
+  <dl class="skills">
+    <div><dt>Languages</dt><dd>C, C++, JavaScript, HTML, CSS</dd></div>
+    <div><dt>Parallel programming</dt><dd>OpenMP (parallel regions, reduction, shared and private variables)</dd></div>
+    <div><dt>Databases</dt><dd>MySQL and SQL</dd></div>
+    <div><dt>Developer tools</dt><dd>Git, GitHub, VS Code</dd></div>
+    <div><dt>Learning next</dt><dd>Python for machine learning, MPI for distributed systems</dd></div>
+  </dl>
+</section>
+
+<section id="projects"><h2>Projects</h2>
+  <div class="projects">
+    <article><h3>OpenMP Lab 5: Reduction</h3><p><b>Problem:</b> combine partial results from many threads without data races.<br><b>Solution:</b> used the OpenMP <code>reduction</code> clause in a parallel loop.<br><b>Stack:</b> C/C++, OpenMP.</p><p class="meta">University lab, PDC course</p></article>
+    <article><h3>OpenMP Lab 6: Shared and private variables</h3><p><b>Problem:</b> wrong results when threads update the same variable.<br><b>Solution:</b> separated <code>shared</code> and <code>private</code> data and compared the outputs.<br><b>Stack:</b> C/C++, OpenMP.</p><p class="meta">University lab, PDC course</p></article>
+    <article><h3>Parallel Prime Counter</h3><p><b>Problem:</b> counting primes is slow on one thread.<br><b>Solution:</b> serial and OpenMP versions with timing, so the speed-up can be measured on any machine.<br><b>Stack:</b> C++, OpenMP.</p>
+    <p><a href="projects/openmp-parallel-prime-counter/main.cpp">View source</a></p></article>
+    <article><h3>This portfolio website</h3><p><b>Problem:</b> present my profile online in one place.<br><b>Solution:</b> a responsive, accessible site in plain HTML, CSS and JavaScript, deployed from GitHub.<br><b>Stack:</b> HTML, CSS, JavaScript, Git, Vercel or Netlify.</p>
+    <p><a href="https://github.com/ushnasyed04-gif" rel="noopener">GitHub profile</a></p></article>
+  </div>
+</section>
+
+<section id="case-study"><h2>Case study: Parallel Prime Counter</h2>
+  <dl class="case">
+    <dt>My role</dt><dd>Sole developer: design, code, testing and write-up.</dd>
+    <dt>Process</dt><dd>Wrote a correct serial version first, then added OpenMP to the outer loop and compared both results for the same range.</dd>
+    <dt>Implementation choices</dt><dd>Used <code>reduction(+:count)</code> to avoid a shared-counter race, and <code>schedule(dynamic)</code> because checking larger numbers takes longer, so equal chunks would leave some threads idle.</dd>
+    <dt>Challenges</dt><dd>Getting identical counts from both versions and timing fairly with <code>omp_get_wtime()</code>.</dd>
+    <dt>Outcome</dt><dd>A small program that prints the prime count and timing for serial and parallel runs. Speed-up depends on your CPU, so run it on your own machine to see it.</dd>
+  </dl>
+</section>
+
+<section id="experience"><h2>Experience and training</h2>
+  <article class="row"><h3>Academic experience</h3><p>Hands-on OpenMP laboratory work in the Parallel and Distributed Computing course, and team and individual coursework in Software Engineering. I have no industry internship yet and am looking for one.</p></article>
+</section>
+
+<section id="learning"><h2>Certifications and courses</h2>
+  <p>No external certificates yet. I am currently learning through my university program, and I plan to add online courses in Python and machine learning as I complete them.</p>
+</section>
+
+<section id="achievements"><h2>Achievements and awards</h2>
+  <p>No awards yet. My current milestones are completing my PDC labs, building four portfolio projects, and publishing my work on GitHub.</p>
+</section>
+
+<section id="specializations"><h2>Focus areas</h2>
+  <ul class="plain"><li><b>Parallel programming:</b> shared-memory parallelism with OpenMP.</li><li><b>AI and machine learning:</b> my chosen career direction.</li><li><b>Databases:</b> relational design and SQL queries with MySQL.</li></ul>
+</section>
+
+<section id="process"><h2>Tools and working process</h2>
+  <p>I plan the task, write a simple working version first, test it, then improve it. I keep my code in Git with small, clear commits and publish it on GitHub.</p>
+  <h3>Languages and soft skills</h3>
+  <p>English. Problem solving and teamwork.</p>
+</section>
+
+<section id="resume"><h2>Resume</h2>
+  <p>My current CV is available as a PDF.</p>
+  <p class="actions"><a class="btn" href="cv/Ushna_Adeel_CV.pdf" target="_blank" rel="noopener">View CV</a><a class="btn ghost" href="cv/Ushna_Adeel_CV.pdf" download>Download CV</a></p>
+</section>
+
+<section id="contact"><h2>Contact</h2>
+  <p>I am open to internships and project collaboration. If you have an opportunity or an idea, write to me.</p>
+  <p class="actions"><a class="btn" href="mailto:ushnasyed04@gmail.com">Email me</a><a class="btn ghost" href="https://github.com/ushnasyed04-gif" rel="noopener">GitHub</a></p>
+  <p class="small">Email: <a href="mailto:ushnasyed04@gmail.com">ushnasyed04@gmail.com</a></p>
+</section>
+</main>
+
+<footer><p>&copy; <span id="year">2026</span> Ushna Adeel. Software Engineering, University of Sindh, Jamshoro.</p>
+<p><a href="https://github.com/ushnasyed04-gif" rel="noopener">GitHub</a> &middot; <a href="mailto:ushnasyed04@gmail.com">Email</a> &middot; <a href="#home">Back to top</a></p></footer>
+<script src="script.js"></script>
+</body>
+</html>
